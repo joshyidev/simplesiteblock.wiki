@@ -1,5 +1,3 @@
-# Documentation
-
 Like the name suggests, SimpleSiteBlock is a simple site blocker for blocking distracting sites. It is not an ad blocker. It does not filter page resources, hide page elements, or modify requests after a page has
 loaded.
 
