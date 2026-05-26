@@ -1,15 +1,13 @@
-Like the name suggests, SimpleSiteBlock is a simple site blocker for blocking
+SimpleSiteBlock is a simple site blocker for blocking
 distracting sites. It is not an ad blocker. It blocks top-level HTTP(S)
 navigations and does not filter page resources, hide page elements, or modify a
-page after it has loaded.
-
-SimpleSiteBlock is a Chrome Manifest V3 extension. Blocking is implemented with
+page after it has loaded. Blocking is implemented with
 Chrome's `declarativeNetRequest` API by redirecting matching `main_frame`
 requests to the extension's block page.
 
 ## Matching Model
 
-SimpleSiteBlock is subtree-only: every valid block or allow entry matches the
+Matching URLs in SimpleSiteBlock is subtree-only: every valid block or allow entry matches the
 host and all of its subdomains. There is no exact-host-only matching.
 
 Examples:
