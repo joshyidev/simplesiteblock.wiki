@@ -2,7 +2,7 @@ SimpleSiteBlock does not collect, transmit, or share any personal data.
 
 ## What stays on your device
 
-Settings, custom rules, downloaded block-list contents, and the optional options-page password hash are stored locally in your browser using the browser's built-in extension storage. SimpleSiteBlock does not send this data to the developer or any analytics service.
+Settings, custom rules, downloaded block-list contents, and the optional options-page password are stored locally in your browser using the browser's built-in extension storage. The options-page password is stored as plaintext when enabled; it is a personal accountability gate, not a security boundary. SimpleSiteBlock does not send this data to the developer or any analytics service.
 
 ## Network requests
 
@@ -14,10 +14,9 @@ SimpleSiteBlock contains no analytics, telemetry, crash reporting, or any other 
 
 ## Permissions
 
-The extension uses the following browser permissions solely to provide its core blocking functionality:
+The Chrome extension uses the following permissions solely to provide its core blocking functionality:
 
-- **webNavigation** — to detect and block navigations to sites on your lists.
-- **tabs** — to redirect blocked navigations to the blocked-page screen, close blocked tabs when configured, and check incognito tab state.
+- **declarativeNetRequest** — to let Chrome apply top-level site-blocking rules and redirect blocked navigations to the block page.
 - **storage / unlimitedStorage** — to save your lists, rules, and settings locally.
 - **alarms** — to schedule automatic list updates at the interval you configure.
-- **http:// and https://** host access — to fetch block lists from the URLs you provide and to intercept navigations.
+- **http:// and https://** host access — to fetch block lists from the URLs you provide and to apply blocking rules to HTTP(S) navigations.
