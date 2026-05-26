@@ -14,7 +14,7 @@ SimpleSiteBlock contains no analytics, telemetry, crash reporting, or any other 
 
 ## Permissions
 
-The Chrome extension uses the following permissions solely to provide its core blocking functionality:
+The extension uses the following browser permissions solely to provide its core blocking functionality:
 
 - **declarativeNetRequest** — to let Chrome apply top-level site-blocking rules and redirect blocked navigations to the block page.
 - **storage / unlimitedStorage** — to save your lists, rules, and settings locally.
