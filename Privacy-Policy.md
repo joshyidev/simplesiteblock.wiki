@@ -19,4 +19,5 @@ The extension uses the following browser permissions solely to provide its core 
 - **declarativeNetRequest** — to let Chrome apply top-level site-blocking rules and redirect blocked navigations to the block page.
 - **storage / unlimitedStorage** — to save your lists, rules, and settings locally.
 - **alarms** — to schedule automatic list updates at the interval you configure.
+- **webNavigation** - to detect top-level navigations to blocked sites and redirect/close the tab reliably.
 - **http:// and https://** host access — to fetch block lists from the URLs you provide and to apply blocking rules to HTTP(S) navigations.
